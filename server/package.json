@@ -1,0 +1,15 @@
+{
+  "type": "module",
+  "name": "server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "mediasoup": "^3.x",
+    "socket.io": "^4.x",
+    "express": "^4.x"
+  }
+}

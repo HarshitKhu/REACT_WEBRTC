@@ -1,0 +1,15 @@
+.video-grid {
+  display: grid;
+  width: 100%;
+  height: 100vh;
+  gap: 8px;
+  background: #0f172a;
+}
+
+.video-tile {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  background: black;
+}
